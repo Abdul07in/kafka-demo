@@ -1,0 +1,23 @@
+{
+  "doc": "order records",
+  "fields": [
+    {
+      "doc": "The int type is a 32-bit signed integer.",
+      "name": "order_id",
+      "type": "int"
+    },
+    {
+      "doc": "The double type is a double precision (64-bit) IEEE 754 floating-point number.",
+      "name": "product_id",
+      "type": "int"
+    },
+    {
+      "doc": "The string is a unicode character sequence.",
+      "name": "status",
+      "type": "string"
+    }
+  ],
+  "name": "orders",
+  "namespace": "com.majeed.kafkaservice",
+  "type": "record"
+}
