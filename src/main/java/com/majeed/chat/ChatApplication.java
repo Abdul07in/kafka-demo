@@ -1,13 +1,13 @@
-package com.majeed.kafkademo;
+package com.majeed.chat;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class KafkaDemoApplication {
+public class ChatApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(KafkaDemoApplication.class, args);
+        SpringApplication.run(ChatApplication.class, args);
     }
 
 }
